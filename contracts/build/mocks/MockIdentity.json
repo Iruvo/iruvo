@@ -1,0 +1,136 @@
+{
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "name": "agentWallet",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        }
+      ],
+      "name": "getAgentWallet",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "spender",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        }
+      ],
+      "name": "isAuthorizedOrOwner",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "next",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "name": "ownerOf",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "owner_",
+          "type": "address"
+        }
+      ],
+      "name": "register",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        },
+        {
+          "internalType": "address",
+          "name": "w",
+          "type": "address"
+        }
+      ],
+      "name": "setWallet",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080806040523461001b57600160025561025a90816100208239f35b5f80fdfe6080604081815260049182361015610015575f80fd5b5f3560e01c908162339509146101dc5750806332e33e85146101ad5780634420e4861461013a5780634c8fe5261461011c5780636352211e146100ee578063d95e72be146100b35763d963761a1461006b575f80fd5b346100af57806003193601126100af576024356001600160a01b03811692908390036100af57355f90815260016020522080546001600160a01b0319169091179055005b5f80fd5b50346100af57806003193601126100af576020906100cf61020e565b906024355f525f835260018060a01b0380825f20541691519216148152f35b50346100af5760203660031901126100af57602091355f525f825260018060a01b03815f2054169051908152f35b50346100af575f3660031901126100af576020906002549051908152f35b50346100af5760203660031901126100af5761015461020e565b60025491905f19831461019a576020935060018301600255825f525f8452815f209060018060a01b03166bffffffffffffffffffffffff60a01b82541617905551908152f35b601184634e487b7160e01b5f525260245ffd5b50346100af5760203660031901126100af57602091355f526001825260018060a01b03815f2054169051908152f35b919050346100af5760203660031901126100af5791355f90815260016020908152929020546001600160a01b03168152f35b600435906001600160a01b03821682036100af5756fea264697066735822122087b175fe729e154f82e5cdb6c7972f6e3033df205e52665b7138d18aa13489bc64736f6c63430008180033"
+}

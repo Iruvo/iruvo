@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" role="img" aria-label="Iruvo">
+  <rect width="1500" height="500" fill="#0F1222"/>
+  <g transform="translate(310.7 150.8) scale(1.45)">
+    <g transform="scale(0.2) translate(-220 -220)">
+  <path fill="#F6DACA" transform="translate(-20 -20)" d="M683.9 316.1A260 260 0 0 0 316.1 683.9L408 592A130 130 0 0 1 592 408Z"/>
+  <path fill="#F6DACA" transform="translate(20 20)" d="M316.1 683.9A260 260 0 0 0 683.9 316.1L592 408A130 130 0 0 1 408 592Z"/>
+  <path fill="#FF6B4A" d="M500 424L576 500L500 576L424 500Z"/>
+    </g>
+    <g transform="translate(146 6)">
+  <clipPath id="bw-night"><rect x="-20" y="0" width="520" height="100"/></clipPath>
+  <g clip-path="url(#bw-night)" fill="none" stroke="#F6DACA" stroke-width="26" stroke-linejoin="miter" stroke-miterlimit="4">
+    <path d="M13 0V100"/>
+    <g transform="translate(46 0)">
+      <path d="M13 0V100"/>
+      <path d="M13 13H43A22 22 0 0 1 43 57H13"/>
+      <path d="M38 60L66 112"/>
+    </g>
+    <path transform="translate(146 0)" d="M13 0V58A29 29 0 0 0 71 58V0"/>
+    <path transform="translate(250 0)" d="M6 -8L45 108L84 -8"/>
+    <circle cx="410" cy="50" r="37"/>
+  </g>
+    </g>
+  </g>
+</svg>

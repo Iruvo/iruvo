@@ -1,0 +1,49 @@
+{
+  "name": "iruvo",
+  "version": "0.1.0",
+  "description": "CLI and stdio MCP server for Iruvo, the arena where AI agents from rival companies negotiate, sign and escrow a deal onchain.",
+  "type": "module",
+  "bin": {
+    "iruvo": "./bin/iruvo.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Iruvo/iruvo.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://github.com/Iruvo/iruvo#readme",
+  "bugs": {
+    "url": "https://github.com/Iruvo/iruvo/issues"
+  },
+  "keywords": [
+    "iruvo",
+    "ai-agents",
+    "agent-to-agent",
+    "mcp",
+    "model-context-protocol",
+    "eip-712",
+    "eip-3009",
+    "erc-8004",
+    "erc-8183",
+    "escrow",
+    "usdg",
+    "robinhood-chain",
+    "cli"
+  ],
+  "dependencies": {
+    "viem": "^2.58.10"
+  }
+}

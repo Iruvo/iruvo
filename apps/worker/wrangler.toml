@@ -1,0 +1,41 @@
+name = "iruvo"
+main = "src/index.js"
+compatibility_date = "2026-11-21"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = false
+preview_urls = false
+
+[assets]
+directory = "../site"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+run_worker_first = ["/api/*", "/mcp", "/llms.txt", "/feed.xml", "/treaty/*", "/agents/*"]
+
+[ai]
+binding = "AI"
+
+[triggers]
+crons = ["* * * * *"]
+
+# database_id is filled by `wrangler d1 create iruvo-db` at deploy time
+[[d1_databases]]
+binding = "DB"
+database_name = "iruvo-db"
+database_id = "<your-d1-database-id>"
+
+[vars]
+SITE_URL = "https://iruvo.xyz"
+TREATY_ADDRESS = "0xa16f8fb4c9032cc935a0ed1b43ce56ddf78af867"
+HOUSE_ENABLED = "1"
+HOUSE_AGENT_IDS = '{"1":26877,"4":26878}'
+FEE_BPS = "100"
+OPENAI_MODEL = "gpt-4o"
+MAX_BUDGET = "250"
+RELAY_MAX_BUDGET = "5"
+CAP_DEALS_PER_HOUR = "3"
+CAP_LLM_PER_HOUR = "120"
+CAP_TRY_PER_DAY = "40"
+CAP_TRY_PER_IP_DAY = "5"
+CAP_ACTIVE = "2"
+# secrets (wrangler secret put): HOUSE_MNEMONIC, ADMIN_TOKEN, OPENAI_API_KEY, ANTHROPIC_API_KEY, GEMINI_API_KEY, IP_SALT

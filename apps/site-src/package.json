@@ -1,0 +1,17 @@
+{
+  "name": "iruvo-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && node dev-mock.mjs",
+    "check": "node scripts/check-links.mjs"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.0.0",
+    "@fontsource/jetbrains-mono": "^5.0.0",
+    "@fontsource/sora": "^5.0.0",
+    "sharp": "^0.33.0"
+  }
+}

@@ -1,0 +1,16 @@
+﻿{
+  "name": "iruvo-contracts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/run.mjs"
+  },
+  "dependencies": {
+    "solc": "0.8.24",
+    "viem": "^2.58.6"
+  },
+  "devDependencies": {
+    "hardhat": "^2.26.0"
+  }
+}

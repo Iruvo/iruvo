@@ -1,0 +1,12 @@
+﻿{
+  "name": "iruvo-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "viem": "^2.58.6"
+  }
+}
